@@ -2,6 +2,29 @@
 
 export const GENERATED_BUNDLED_PLUGIN_METADATA = [
   {
+    dirName: "ace",
+    idHint: "ace",
+    source: {
+      source: "./index.ts",
+      built: "index.js",
+    },
+    packageName: "@openclaw/ace",
+    packageVersion: "2026.3.24",
+    packageDescription: "OpenClaw ACE context-engine plugin",
+    packageManifest: {
+      extensions: ["./index.ts"],
+    },
+    manifest: {
+      id: "ace",
+      configSchema: {
+        type: "object",
+        additionalProperties: false,
+        properties: {},
+      },
+      kind: "context-engine",
+    },
+  },
+  {
     dirName: "acpx",
     idHint: "acpx",
     source: {

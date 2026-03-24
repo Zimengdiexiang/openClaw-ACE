@@ -1,0 +1,9 @@
+{
+  "id": "ace",
+  "kind": "context-engine",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

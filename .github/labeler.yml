@@ -209,6 +209,10 @@
   - changed-files:
       - any-glob-to-any-file:
           - "extensions/lobster/**"
+"extensions: ace":
+  - changed-files:
+      - any-glob-to-any-file:
+          - "extensions/ace/**"
 "extensions: memory-core":
   - changed-files:
       - any-glob-to-any-file:
